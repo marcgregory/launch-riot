@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A neo-brutalist launch page with bold typography, hard shadows, and tactile interactions."
+    />
+    <title>Launch Riot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <nav class="nav-shell">
+        <a class="brand" href="#" aria-label="Launch Riot home">
+          <span class="brand-mark">LR</span>
+          <span>Launch Riot</span>
+        </a>
+
+        <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open navigation menu" />
+        <label class="nav-button" for="nav-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <div class="nav-links">
+          <a href="#proof">Proof</a>
+          <a href="#system">System</a>
+          <a href="#pricing">Pricing</a>
+          <a class="nav-cta" href="#start">Start now</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-grid" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="kicker">Noisy launch kit / zero bland pixels</p>
+          <h1 id="hero-title">
+            Ship a page that
+            <span class="headline-sticker">shouts back</span>
+          </h1>
+          <p class="hero-text">
+            Launch Riot turns timid product ideas into punchy, responsive landing pages with hard
+            shadows, loud hierarchy, and action-focused sections that still stay usable.
+          </p>
+          <div class="hero-actions" id="start">
+            <a class="button button-primary" href="mailto:hello@example.com">Book a sprint</a>
+            <a class="button button-secondary" href="#system">See the system</a>
+          </div>
+        </div>
+
+        <div class="hero-board" aria-label="Launch dashboard preview">
+          <div class="board-label">Live board</div>
+          <div class="metric-card metric-main">
+            <span>Hype score</span>
+            <strong>98%</strong>
+          </div>
+          <div class="metric-card metric-red">
+            <span>Clicks</span>
+            <strong>12.8k</strong>
+          </div>
+          <div class="metric-card metric-violet">
+            <span>Waitlist</span>
+            <strong>4,204</strong>
+          </div>
+          <div class="shape shape-square"></div>
+          <div class="shape shape-circle"></div>
+          <div class="burst" aria-hidden="true">*</div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Launch capabilities">
+        <div>
+          <span>Bold copy</span>
+          <span>Hard shadows</span>
+          <span>Fast builds</span>
+          <span>Responsive systems</span>
+          <span>Accessible contrast</span>
+          <span>Bold copy</span>
+          <span>Hard shadows</span>
+          <span>Fast builds</span>
+          <span>Responsive systems</span>
+          <span>Accessible contrast</span>
+        </div>
+      </section>
+
+      <section class="proof-section" id="proof" aria-labelledby="proof-title">
+        <div class="section-heading">
+          <p class="kicker">Results that refuse to whisper</p>
+          <h2 id="proof-title">Launch pages with teeth.</h2>
+        </div>
+        <div class="proof-grid">
+          <article class="proof-card">
+            <span class="proof-number">01</span>
+            <h3>Sharper story</h3>
+            <p>Message hierarchy is built around what buyers scan first: promise, proof, and next action.</p>
+          </article>
+          <article class="proof-card">
+            <span class="proof-number">02</span>
+            <h3>Reusable blocks</h3>
+            <p>Sections are made from repeatable primitives so your next page does not become a pile of one-offs.</p>
+          </article>
+          <article class="proof-card">
+            <span class="proof-number">03</span>
+            <h3>Actual behavior</h3>
+            <p>Buttons press, cards lift, focus states pop, and motion respects people who prefer less movement.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="system-section" id="system" aria-labelledby="system-title">
+        <div class="system-panel">
+          <p class="kicker">Design tokens baked in</p>
+          <h2 id="system-title">Cream paper. Black ink. Pop colors.</h2>
+          <p>
+            The page centralizes color, border, shadow, type, and spacing values as CSS variables,
+            then reuses them across buttons, panels, metrics, badges, and section rhythms.
+          </p>
+        </div>
+        <div class="token-grid" aria-label="Design token examples">
+          <div class="token token-cream"><span>#FFFDF5</span></div>
+          <div class="token token-red"><span>#FF6B6B</span></div>
+          <div class="token token-yellow"><span>#FFD93D</span></div>
+          <div class="token token-violet"><span>#C4B5FD</span></div>
+        </div>
+      </section>
+
+      <section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
+        <div class="section-heading">
+          <p class="kicker">Pick your volume</p>
+          <h2 id="pricing-title">Sprint packages</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Poster</h3>
+            <p class="price">$900</p>
+            <p>One high-impact landing page with copy structure, responsive styling, and a clean handoff.</p>
+            <a class="button button-outline" href="mailto:hello@example.com?subject=Poster sprint">Choose Poster</a>
+          </article>
+          <article class="price-card featured-price">
+            <span class="badge">Most loud</span>
+            <h3>Campaign</h3>
+            <p class="price">$2.4k</p>
+            <p>Landing page, launch sections, conversion states, and a compact reusable style system.</p>
+            <a class="button button-primary" href="mailto:hello@example.com?subject=Campaign sprint">Choose Campaign</a>
+          </article>
+          <article class="price-card">
+            <h3>System</h3>
+            <p class="price">$4.8k</p>
+            <p>Multi-page kit with tokens, component variants, documentation, and accessibility review.</p>
+            <a class="button button-outline" href="mailto:hello@example.com?subject=System sprint">Choose System</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Launch Riot</p>
+      <a class="button button-secondary" href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>
